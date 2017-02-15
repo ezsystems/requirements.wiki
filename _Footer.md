@@ -1,0 +1,1 @@
+Copyright (c) 2017 eZ Systems AS / eZ Systems US, Inc. | https://ez.no/ | Licensed under the Creative Commons Attribution-ShareAlike 4.0 International Public License.
