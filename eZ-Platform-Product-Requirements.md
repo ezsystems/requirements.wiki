@@ -1,1 +1,1 @@
-Welcome to the requirements wiki!
+[eZ Platform](https://ezplatform.com/) is an Open Source CMS, written in PHP using the Symfony framework. Requirements for future versions of eZ Platform are proposed, discussed, revised, and committed here.
